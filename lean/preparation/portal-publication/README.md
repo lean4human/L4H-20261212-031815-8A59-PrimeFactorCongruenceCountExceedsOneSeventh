@@ -23,3 +23,21 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Definitions and assumptions
 
     The count ranges over positive integers, with $\Omega(1)=0$. The modulus is fixed at $7$.
+
+## Source attribution
+
+Authors: Zhi-Wei Sun
+
+Location: Page eight, Conjecture One dot Two, the modulus seven case and its stated threshold.
+
+Zhi-Wei Sun posed this case and specified the threshold on the basis of computation.
+
+Previous manuscript commit: `c05e9b49cef9dd07d217f253a3d01bba5588d5a4`
+
+## 中文题面
+
+对正整数 $j$，记 $\Omega(j)$ 为按重数计算的素因子个数。孙智伟猜想，对每个实数 $x\ge 6044$，均有
+
+$$
+\#\bigl\{j\in\mathbb{Z}_{>0}: j\le x,\ 7\mid(j-\Omega(j))\bigr\}>\frac{x}{7}
+$$
