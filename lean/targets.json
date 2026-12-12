@@ -24,6 +24,30 @@
           "value": "这项猜想询问，从指定阈值起，对每个实数截点，素因子总数与原数模七同余的正整数个数是否始终严格超过截点的七分之一。"
         }
       },
+      "review": {
+        "boundary_cases": "The cutoff threshold is inclusive. The interval includes the unit and the congruence excludes it. Fractional cutoffs are rounded down for indexing and used directly in the comparison.",
+        "correspondence": {
+          "conclusion": "The cardinality of the finite set of qualifying indices, viewed as a real, strictly exceeds one seventh of the original real cutoff.",
+          "correspondence": "The natural floor translates the inclusive real cutoff into the last candidate integer. The casts preserve the integer difference and the real cardinality comparison.",
+          "definitions": "Sun's capital Omega counts prime factors with multiplicity. The count is zero at one, and the congruence tests whether seven divides the index minus that count.",
+          "hypotheses": "Every real cutoff from six thousand forty-four onward is in scope, with the modulus fixed at seven and candidate indices ranging from one up to each cutoff.",
+          "reviewer": "site-review-V86kkBash8yYlNQX5_NoNqoUvtsgEkhB2B9TjVR9C2Y",
+          "scope": "The assertion is Sun's explicitly listed modulus seven component. The other listed moduli and the preceding question on eventual strict excess have their own source coordinates.",
+          "source_statement": "In the thirteenth arXiv version, page eight of Sun's paper explicitly includes seven in the strict excess clause of Conjecture One dot Two and gives the threshold six thousand forty-four."
+        },
+        "dependencies": "Mathlib supplies the prime factor count, natural floor of a real, closed finite intervals, integer divisibility, finite cardinality and the real comparison.",
+        "domains": "Cutoffs are real, candidate indices and factor counts are natural numbers, and the subtraction and divisibility in the filter take place in the integers.",
+        "evidence": {
+          "audit_sha256": "e7b7ad60edd96c229cedc8e80260c2e4d630af637fdff939450cda7ec271f8cb",
+          "owner_pull_request": 2,
+          "proposal_sha256": "df90b6702d908cfe7e86e240310df4f8e64d8b1e6f8d511311a7e719499f7a61"
+        },
+        "nonvacuity": "The starting cutoff is admissible. At this cutoff the candidate nine qualifies since it has two prime factors counted with multiplicity and their subtraction from nine gives seven.",
+        "preparer": "site-publication-528dc9599ad56b5ea592a72df3ea9193dbe9bdd2",
+        "reviewer": "site-review-V86kkBash8yYlNQX5_NoNqoUvtsgEkhB2B9TjVR9C2Y",
+        "source_sha256": "986ba3f763ebc87b66abf361a8dca9a678ccfaef48851dc7e412ff1be8ecfe13",
+        "target_digest": "f71fc66d24ff995e2e7817c0cf556af259d8db96e8f90581a7303d4136917570"
+      },
       "source": {
         "authors": [
           "Zhi-Wei Sun"
@@ -34,7 +58,7 @@
         "revision": "528dc9599ad56b5ea592a72df3ea9193dbe9bdd2",
         "sha256": "986ba3f763ebc87b66abf361a8dca9a678ccfaef48851dc7e412ff1be8ecfe13"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f71fc66d24ff995e2e7817c0cf556af259d8db96e8f90581a7303d4136917570"
     }
   }

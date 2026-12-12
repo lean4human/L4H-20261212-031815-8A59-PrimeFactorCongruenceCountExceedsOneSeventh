@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At one the prime factor list is empty. At nine the same prime three occurs twice and contributes two to the count.",
+      "clause": "prime-factors-with-multiplicity",
+      "conclusion": "The multiplicity count of the candidate is the quantity subtracted from the candidate in the congruence test.",
+      "definitions": "Mathlib's prime factor list records one entry per occurrence of a prime, and cardFactors takes its length.",
+      "dependencies": "The imported Mathlib function ArithmeticFunction.cardFactors accepts a natural number in the frozen filter.",
+      "hypotheses": "The closed interval starts at one, which places each argument of the factor count in Sun's positive integer domain.",
+      "nonvacuity": "Nine belongs to the candidate interval at the threshold and has two prime factors counted with multiplicity.",
+      "quantifiers": "Each positive integer selected for testing has its own prime factor count under the same definition.",
+      "scope_and_credit": "Sun defines capital Omega with multiplicity in the abstract and introduction of his fixed arXiv version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The implication applies at the threshold itself. Between consecutive integers the index set stays constant while the real quotient varies.",
+      "clause": "real-cutoff",
+      "conclusion": "For each cutoff satisfying the premise the target imposes the strict count bound at that very cutoff.",
+      "definitions": "The cutoff is a real number. Its natural floor is the inclusive upper index of the finite counting interval.",
+      "dependencies": "Mathlib supplies real order and the natural floor operation appearing in the target.",
+      "hypotheses": "The implication premise includes the table entry six thousand forty-four for modulus seven and every larger real cutoff.",
+      "nonvacuity": "The threshold itself satisfies the antecedent, and the next half-integer is another admissible input.",
+      "quantifiers": "The leading universal quantifier ranges over every real cutoff in the stated domain, including fractional cutoffs.",
+      "scope_and_credit": "The threshold and universal comparison come from the modulus seven instance on page eight of Sun's Conjecture One dot Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An integer cutoff is tested as a candidate. At a fractional cutoff the greatest possible candidate is the preceding integer.",
+      "clause": "positive-integer-congruence-count",
+      "conclusion": "Membership in the filtered interval means that the candidate lies in range and the integer seven divides its difference from the factor count.",
+      "definitions": "For a natural index at a nonnegative real cutoff, being at most its natural floor is equivalent to being at most the cutoff.",
+      "dependencies": "The construction uses Mathlib's closed natural interval, finite filtering, integer subtraction, and integer divisibility.",
+      "hypotheses": "The interval has endpoints one and the natural floor. Both operands in the congruence difference are explicitly cast to integers.",
+      "nonvacuity": "Nine is inside the interval at the threshold, and the difference of nine and its two prime factors is divisible by seven.",
+      "quantifiers": "For each admissible cutoff the finite filter tests every positive integer up to and including the cutoff when it is integral.",
+      "scope_and_credit": "Sun's set builder uses the index minus its capital Omega count and divisibility by the chosen modulus.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the initial cutoff the unit is in range and excluded by the predicate, while nine is in range and included.",
+      "clause": "unit-and-fixed-modulus",
+      "conclusion": "The difference for the unit is one, which has no integer quotient upon division by seven and hence contributes zero to the count.",
+      "definitions": "The unit has an empty prime factor list, so its factor count in Mathlib is zero.",
+      "dependencies": "Mathlib supplies the natural argument of the factor count and the integer divisibility relation applied to the casts.",
+      "hypotheses": "The lower endpoint admits one as a candidate, and the divisor in the filter is fixed as the integer seven.",
+      "nonvacuity": "The candidate one fails and nine succeeds at the same cutoff, so the congruence filter has mathematically distinct cases.",
+      "quantifiers": "The divisor is seven for all tested indices and for all admissible real cutoffs of this single modulus case.",
+      "scope_and_credit": "Sun lists seven in the conjecture's modulus table. The unit convention follows from his definition with multiplicity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality fails the strict comparison. For fractional cutoffs the quotient retains the fractional contribution.",
+      "clause": "strict-lower-bound",
+      "conclusion": "The quotient is strictly less than the cast cardinality, which expresses Sun's strict excess over one seventh.",
+      "definitions": "Lean casts the number of selected indices to a real and divides the given real cutoff by seven.",
+      "dependencies": "The comparison uses Mathlib's finite cardinality, natural to real coercion, real division, and strict order.",
+      "hypotheses": "The selected indices are exactly the positive integers satisfying the range and divisibility conditions for the given cutoff.",
+      "nonvacuity": "The statement asserts a numerical lower bound at the initial cutoff and at arbitrarily large real cutoffs.",
+      "quantifiers": "The final comparison is required separately for every real cutoff at or above the inclusive starting value.",
+      "scope_and_credit": "Sun's greater-than clause applies to seven. The separately stated strict upper bound applies to modulus four.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "df90b6702d908cfe7e86e240310df4f8e64d8b1e6f8d511311a7e719499f7a61",
+  "repository": "lean4human/L4H-20261212-031815-8A59-PrimeFactorCongruenceCountExceedsOneSeventh",
+  "reviewer_operation": "site-review-V86kkBash8yYlNQX5_NoNqoUvtsgEkhB2B9TjVR9C2Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Sun defines capital Omega as the total number of prime factors counted with multiplicity. Page eight states strict excess of the count over the cutoff divided by the modulus for a list including seven and gives six thousand forty-four as its inclusive threshold. The frozen target quantifies over all eligible reals, counts the positive integer indices up to their natural floor that pass the integer divisibility test, and compares that cardinality strictly with the quotient of the original real cutoff. These clauses cover the complete separately specified modulus seven assertion.",
+  "source_digest": "986ba3f763ebc87b66abf361a8dca9a678ccfaef48851dc7e412ff1be8ecfe13",
+  "target_id": "proposition"
+}
