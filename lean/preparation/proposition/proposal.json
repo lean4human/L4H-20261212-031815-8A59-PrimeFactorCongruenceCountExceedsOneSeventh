@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For a positive integer $j$, let $\\Omega(j)$ be its number of prime factors counted with multiplicity.",
+      "id": "prime-factors-with-multiplicity",
+      "lean_fragment": "ArithmeticFunction.cardFactors j",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Sun conjectured that for every real $x\\ge 6044$,",
+      "id": "real-cutoff",
+      "lean_fragment": "∀ x : ℝ, (6044 : ℝ) ≤ x →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\#\\bigl\\{j\\in\\mathbb{Z}_{>0}: j\\le x,\\ 7\\mid(j-\\Omega(j))\\bigr\\}",
+      "id": "positive-integer-congruence-count",
+      "lean_fragment": "let matching := (Finset.Icc (1 : ℕ) ⌊x⌋₊).filter\n      (fun j => (7 : ℤ) ∣ ((j : ℤ) - (ArithmeticFunction.cardFactors j : ℤ)))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The count ranges over positive integers, with $\\Omega(1)=0$. The modulus is fixed at $7$.",
+      "id": "unit-and-fixed-modulus",
+      "lean_fragment": "(fun j => (7 : ℤ) ∣ ((j : ℤ) - (ArithmeticFunction.cardFactors j : ℤ)))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\#\\bigl\\{j\\in\\mathbb{Z}_{>0}: j\\le x,\\ 7\\mid(j-\\Omega(j))\\bigr\\}>\\frac{x}{7}",
+      "id": "strict-lower-bound",
+      "lean_fragment": "let matching := (Finset.Icc (1 : ℕ) ⌊x⌋₊).filter\n      (fun j => (7 : ℤ) ∣ ((j : ℤ) - (ArithmeticFunction.cardFactors j : ℤ)))\n    x / 7 < (matching.card : ℝ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c05e9b49cef9dd07d217f253a3d01bba5588d5a4",
+  "reading": {
+    "en": {
+      "contribution": "The formalization counts prime factors with multiplicity and states the strict lower bound at every real cutoff starting at six thousand forty four.",
+      "credit": "Zhi-Wei Sun posed this conjecture and specified the threshold for the modulus seven case on page eight of the thirteenth arXiv version of On a Pair of Zeta Functions.",
+      "motivation": "Sun used computation to ask whether the count of positive integers that agree with their prime factor counts modulo seven always exceeds one seventh of every real cutoff from his stated threshold onward.",
+      "statement": "For a positive integer $j$, let $\\Omega(j)$ be its number of prime factors counted with multiplicity. Sun conjectured that for every real $x\\ge 6044$,\n\n$$\n\\#\\bigl\\{j\\in\\mathbb{Z}_{>0}: j\\le x,\\ 7\\mid(j-\\Omega(j))\\bigr\\}>\\frac{x}{7}\n$$",
+      "title": "Sun’s counting conjecture on agreement with the prime factor count modulo seven"
+    },
+    "zh": {
+      "contribution": "这一形式化按重数计算素因子个数，并将从六千零四十四起的所有实数截点纳入严格下界命题。",
+      "credit": "孙智伟在《一对泽塔函数》的 arXiv 第十三版第八页提出模七猜想，并给出对应阈值。",
+      "motivation": "孙智伟根据计算提出，从指定阈值起，素因子个数与原数模七同余的正整数，是否在每个实数截点都严格超过截点的七分之一。",
+      "statement": "对正整数 $j$，记 $\\Omega(j)$ 为按重数计算的素因子个数。孙智伟猜想，对每个实数 $x\\ge 6044$，均有\n\n$$\n\\#\\bigl\\{j\\in\\mathbb{Z}_{>0}: j\\le x,\\ 7\\mid(j-\\Omega(j))\\bigr\\}>\\frac{x}{7}\n$$",
+      "title": "孙智伟关于素因子总数与原数模七同余的计数猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-031815-8A59-PrimeFactorCongruenceCountExceedsOneSeventh",
+  "review_scope": {
+    "boundary_cases": "The initial cutoff is included. A noninteger cutoff uses its floor for indexing and its original real value in the quotient. One has zero prime factors and fails the modulus seven filter.",
+    "correspondence": {
+      "conclusion": "The cardinality of the filtered set, embedded in the reals, is strictly larger than the real cutoff divided by seven.",
+      "correspondence": "The natural floor in the index interval captures exactly the positive integers at or below the real cutoff. Integer divisibility encodes the congruence and the comparison uses the original real cutoff.",
+      "definitions": "The count of prime factors uses multiplicity as defined in the abstract and on page two. The Mathlib count gives zero at one. The finite filter selects positive integers that agree with their factor counts modulo seven.",
+      "hypotheses": "The cutoff ranges over all reals at least six thousand forty four, including the first endpoint. The modulus remains seven throughout the proposition.",
+      "reviewer": "site-review-_jNP5h4sANpa1KB7euFVGpclGgRPVqBrQeLJnwFBTtU",
+      "scope": "This is Sun’s individually specified modulus seven case. The other moduli, the adjacent question on eventual behavior and the signed sums from the preceding conjecture have separate source coordinates.",
+      "source_statement": "Page eight of Sun’s thirteenth arXiv version gives a strict counting lower bound in Conjecture One dot Two for the list of moduli including seven. The table specifies six thousand forty four for seven."
+    },
+    "dependencies": "The target uses Mathlib for the prime factor count, real floor, finite intervals, cardinality and integer divisibility.",
+    "domains": "The cutoff is real, the index and prime factor count are natural numbers, and the difference tested for divisibility is formed in the integers.",
+    "nonvacuity": "Six thousand forty four meets the cutoff condition. Nine is in the interval there and its two prime factors give a difference of seven, so the filter has a qualifying input.",
+    "preparer": "site-publication-c05e9b49cef9dd07d217f253a3d01bba5588d5a4",
+    "reviewer": "site-review-_jNP5h4sANpa1KB7euFVGpclGgRPVqBrQeLJnwFBTtU",
+    "source_sha256": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42",
+    "target_digest": "d2db5726474e2b70c68a8447cd04d25b0dc43764d69cb6a311d15ffb63790d54"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Page eight, Conjecture One dot Two, the modulus seven case and its stated threshold.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun posed this case and specified the threshold on the basis of computation.",
+    "revision": "c05e9b49cef9dd07d217f253a3d01bba5588d5a4",
+    "sha256": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42"
+  },
+  "source_digest": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42",
+  "sources": {
+    "README.md": {
+      "sha256": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ x : ℝ, (6044 : ℝ) ≤ x →\n    let matching := (Finset.Icc (1 : ℕ) ⌊x⌋₊).filter\n      (fun j => (7 : ℤ) ∣ ((j : ℤ) - (ArithmeticFunction.cardFactors j : ℤ)))\n    x / 7 < (matching.card : ℝ)\n",
+    "state": "preparing",
+    "target_digest": "d2db5726474e2b70c68a8447cd04d25b0dc43764d69cb6a311d15ffb63790d54"
+  },
+  "target_id": "proposition"
+}
