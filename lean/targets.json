@@ -24,6 +24,30 @@
           "value": "这项猜想询问，从指定阈值起，对每个实数截点，素因子总数与原数模七同余的正整数个数是否始终严格超过截点的七分之一。"
         }
       },
+      "review": {
+        "boundary_cases": "The initial cutoff is included. A noninteger cutoff uses its floor for indexing and its original real value in the quotient. One has zero prime factors and fails the modulus seven filter.",
+        "correspondence": {
+          "conclusion": "The cardinality of the filtered set, embedded in the reals, is strictly larger than the real cutoff divided by seven.",
+          "correspondence": "The natural floor in the index interval captures exactly the positive integers at or below the real cutoff. Integer divisibility encodes the congruence and the comparison uses the original real cutoff.",
+          "definitions": "The count of prime factors uses multiplicity as defined in the abstract and on page two. The Mathlib count gives zero at one. The finite filter selects positive integers that agree with their factor counts modulo seven.",
+          "hypotheses": "The cutoff ranges over all reals at least six thousand forty four, including the first endpoint. The modulus remains seven throughout the proposition.",
+          "reviewer": "site-review-_jNP5h4sANpa1KB7euFVGpclGgRPVqBrQeLJnwFBTtU",
+          "scope": "This is Sun’s individually specified modulus seven case. The other moduli, the adjacent question on eventual behavior and the signed sums from the preceding conjecture have separate source coordinates.",
+          "source_statement": "Page eight of Sun’s thirteenth arXiv version gives a strict counting lower bound in Conjecture One dot Two for the list of moduli including seven. The table specifies six thousand forty four for seven."
+        },
+        "dependencies": "The target uses Mathlib for the prime factor count, real floor, finite intervals, cardinality and integer divisibility.",
+        "domains": "The cutoff is real, the index and prime factor count are natural numbers, and the difference tested for divisibility is formed in the integers.",
+        "evidence": {
+          "audit_sha256": "9630b92d7101be513b59a91ad693b0e8e6d213a58df28517105e11f3ea641940",
+          "owner_pull_request": 1,
+          "proposal_sha256": "777e74f2c7bd788ae1482ee12d09edd9d91c5ba891b1647e47c5c79ee5b9d0b3"
+        },
+        "nonvacuity": "Six thousand forty four meets the cutoff condition. Nine is in the interval there and its two prime factors give a difference of seven, so the filter has a qualifying input.",
+        "preparer": "site-publication-c05e9b49cef9dd07d217f253a3d01bba5588d5a4",
+        "reviewer": "site-review-_jNP5h4sANpa1KB7euFVGpclGgRPVqBrQeLJnwFBTtU",
+        "source_sha256": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42",
+        "target_digest": "d2db5726474e2b70c68a8447cd04d25b0dc43764d69cb6a311d15ffb63790d54"
+      },
       "source": {
         "authors": [
           "Zhi-Wei Sun"
@@ -34,7 +58,7 @@
         "revision": "c05e9b49cef9dd07d217f253a3d01bba5588d5a4",
         "sha256": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d2db5726474e2b70c68a8447cd04d25b0dc43764d69cb6a311d15ffb63790d54"
     }
   }
