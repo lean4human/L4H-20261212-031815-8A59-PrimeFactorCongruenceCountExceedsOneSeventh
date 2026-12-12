@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "One has an empty prime factor list and four has two entries, both equal to two.",
+      "clause": "prime-factors-with-multiplicity",
+      "conclusion": "Each candidate enters the divisibility test with its total number of prime factors counted with multiplicity.",
+      "definitions": "ArithmeticFunction.cardFactors counts the length of the prime factor list, including repeated primes as required by Sun’s capital Omega.",
+      "dependencies": "Mathlib supplies ArithmeticFunction.cardFactors, which is applied directly to the candidate index.",
+      "hypotheses": "The finite interval begins at one, so the count is used on positive integers throughout.",
+      "nonvacuity": "Nine is an eligible index and has two copies of the prime three in its factorization.",
+      "quantifiers": "Every positive integer considered by the filter uses the same prime factor count.",
+      "scope_and_credit": "Sun defines capital Omega in the abstract and introduction of the fixed paper. The modulus seven clause uses that definition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at the threshold activates the implication. Noninteger cutoffs above the threshold also activate it.",
+      "clause": "real-cutoff",
+      "conclusion": "The strict comparison is required at every real cutoff satisfying the stated lower bound.",
+      "definitions": "The cutoff itself is real. The natural floor supplies the endpoint of the index interval.",
+      "dependencies": "The cutoff condition uses the order on the real numbers from Mathlib.",
+      "hypotheses": "Lean uses an inclusive lower bound of six thousand forty four from the table entry for modulus seven.",
+      "nonvacuity": "The threshold itself and all larger reals satisfy the premise, so the universal implication imposes genuine obligations.",
+      "quantifiers": "The leading Lean binder ranges over all real cutoffs, as in the analytic counting statement.",
+      "scope_and_credit": "Sun gives the modulus seven threshold explicitly in the table on page eight of the fixed version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An integer cutoff includes the endpoint in its candidates. One lies in the interval and fails divisibility.",
+      "clause": "positive-integer-congruence-count",
+      "conclusion": "A candidate belongs to the counted set exactly when it lies in range and has the stated congruence.",
+      "definitions": "The predicate checks integer divisibility of the original integer minus its prime factor count by seven.",
+      "dependencies": "Mathlib supplies the closed finite interval, the natural floor, the filter and the integer divisibility relation.",
+      "hypotheses": "The interval starts at one and includes exactly the positive integers up to the real cutoff because its upper endpoint is the natural floor.",
+      "nonvacuity": "Nine survives the filter because its factor count is two and the resulting difference is seven.",
+      "quantifiers": "At each allowed real cutoff the filter tests each natural index in the closed interval once.",
+      "scope_and_credit": "Sun’s original set builder specifies the subtraction and divisibility in Conjecture One dot Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The difference for one equals one, so the lower interval endpoint contributes zero to the cardinality.",
+      "clause": "unit-and-fixed-modulus",
+      "conclusion": "The filter counts indices that agree with their prime factor counts modulo seven, including all prime multiplicities.",
+      "definitions": "The factor count of one is zero because its prime factor list is empty.",
+      "dependencies": "The convention at one follows from Mathlib’s prime factor list and the ordinary integer divisibility relation.",
+      "hypotheses": "Positive indices start at one and the divisor in the defining predicate is the integer seven.",
+      "nonvacuity": "The divisor is positive and the candidate nine has divisible difference seven.",
+      "quantifiers": "The modulus is fixed at seven for every real cutoff and every index in its finite interval.",
+      "scope_and_credit": "The fixed divisor comes from Sun’s explicit modulus seven instance on page eight.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality of the cardinality with the quotient would fail the strict comparison. Fractional parts of cutoffs remain in the quotient.",
+      "clause": "strict-lower-bound",
+      "conclusion": "Lean places one seventh of the cutoff strictly below the cardinality, matching Sun’s greater than sign.",
+      "definitions": "The cardinality of the filtered finite set is cast to a real before comparison with the cutoff divided by seven.",
+      "dependencies": "The order, division, cardinality and coercion in this comparison are supplied by Mathlib.",
+      "hypotheses": "The same real cutoff constrained by the threshold is used in the division, with seven as the positive denominator.",
+      "nonvacuity": "The comparison makes a substantive assertion about the finite cardinality at the initial cutoff and every larger cutoff.",
+      "quantifiers": "The final inequality is inside the implication under the universal binder for real cutoffs.",
+      "scope_and_credit": "Page eight places seven in the lower bound list. Sun states the separate upper bound for modulus four.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "777e74f2c7bd788ae1482ee12d09edd9d91c5ba891b1647e47c5c79ee5b9d0b3",
+  "repository": "lean4human/L4H-20261212-031815-8A59-PrimeFactorCongruenceCountExceedsOneSeventh",
+  "reviewer_operation": "site-review-_jNP5h4sANpa1KB7euFVGpclGgRPVqBrQeLJnwFBTtU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed paper defines capital Omega as the prime factor count with multiplicity. On page eight Sun specifies a strict lower bound for the congruence count over the listed moduli including seven and assigns the threshold of six thousand forty four. The frozen statement includes every real cutoff from that threshold, each positive integer up to the cutoff, integer divisibility by seven, and the original strict comparison with one seventh of the real cutoff.",
+  "source_digest": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42",
+  "target_id": "proposition"
+}
