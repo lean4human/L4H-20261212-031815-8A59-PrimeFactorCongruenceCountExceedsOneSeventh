@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-031815-8A59-PrimeFactorCongruenceCountExceedsOneSeventh",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $j$, let $\\Omega(j)$ be its number of prime factors counted with multiplicity. Sun conjectured that for every real $x\\ge 6044$,\n\n$$\n\\#\\bigl\\{j\\in\\mathbb{Z}_{>0}: j\\le x,\\ 7\\mid(j-\\Omega(j))\\bigr\\}>\\frac{x}{7}\n$$",
+          "title": "Sun’s counting conjecture on agreement with the prime factor count modulo seven",
+          "value": "The conjecture asks whether agreement between an integer and its prime factor count modulo seven gives a strict excess over one seventh of every real cutoff from the stated threshold onward."
+        },
+        "zh": {
+          "statement": "对正整数 $j$，记 $\\Omega(j)$ 为按重数计算的素因子个数。孙智伟猜想，对每个实数 $x\\ge 6044$，均有\n\n$$\n\\#\\bigl\\{j\\in\\mathbb{Z}_{>0}: j\\le x,\\ 7\\mid(j-\\Omega(j))\\bigr\\}>\\frac{x}{7}\n$$",
+          "title": "孙智伟关于素因子总数与原数模七同余的计数猜想",
+          "value": "这项猜想询问，从指定阈值起，对每个实数截点，素因子总数与原数模七同余的正整数个数是否始终严格超过截点的七分之一。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Page eight, Conjecture One dot Two, the modulus seven case and its stated threshold.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun posed this case and specified the threshold on the basis of computation.",
+        "revision": "c05e9b49cef9dd07d217f253a3d01bba5588d5a4",
+        "sha256": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42"
+      },
+      "state": "preparing",
+      "target_digest": "d2db5726474e2b70c68a8447cd04d25b0dc43764d69cb6a311d15ffb63790d54"
+    }
+  }
 }
