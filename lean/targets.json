@@ -31,11 +31,11 @@
         "locator": "Page eight, Conjecture One dot Two, the modulus seven case and its stated threshold.",
         "path": "README.md",
         "prior_credit": "Zhi-Wei Sun posed this case and specified the threshold on the basis of computation.",
-        "revision": "c05e9b49cef9dd07d217f253a3d01bba5588d5a4",
-        "sha256": "5b6fca639a74c4bbc54343592aefd41eb885b09d7cf0c5af7a98eef9623ead42"
+        "revision": "528dc9599ad56b5ea592a72df3ea9193dbe9bdd2",
+        "sha256": "986ba3f763ebc87b66abf361a8dca9a678ccfaef48851dc7e412ff1be8ecfe13"
       },
       "state": "preparing",
-      "target_digest": "d2db5726474e2b70c68a8447cd04d25b0dc43764d69cb6a311d15ffb63790d54"
+      "target_digest": "f71fc66d24ff995e2e7817c0cf556af259d8db96e8f90581a7303d4136917570"
     }
   }
 }
